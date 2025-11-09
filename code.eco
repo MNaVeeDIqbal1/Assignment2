@@ -1,0 +1,35 @@
+Root main() {
+    Wind This program demonstrates EcoLang features
+
+    Sun MAX_COUNT sprout 5;
+    Seed i sprout 0;
+    Seed total sprout 0;
+    Seed rate sprout 1.23e3;      Wind exponential number example
+
+    flow "Welcome to EcoLang!";
+    flow "Enter a number:";
+    Seed userInput sprout 0;
+    absorb userInput;
+
+    leaf add(Seed a, Seed b) {
+        Seed res sprout a + b;
+        earth res;
+    }
+
+    grow (i sprout 0; i balance MAX_COUNT; i sprout i + 1) {
+        Seed temp sprout i * 2;
+        Seed sum sprout add(temp, rate);
+        total sprout total + sum;
+    }
+
+    branch (total balance 0) {
+        flow "Total is zero";
+    } else-branch {
+        flow "Total:";
+        flow total;
+    }
+
+    Bloom isPositive sprout (total balance 0) == Decay;  Wind tricky boolean expression
+    earth 0;
+    _bA91
+}
